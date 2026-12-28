@@ -1,0 +1,29 @@
+POPULATION DATA ANALYSIS REPORT
+========================================
+Total Population: 10000
+Average Age: 34.68
+Median Age: 34.00
+Minimum Age: 1
+Maximum Age: 90
+
+Gender Distribution:
+Gender
+Female    5001
+Male      4773
+Other      226
+
+Age Group Distribution:
+Age_Group
+0-18     1884
+19-30    2247
+31-45    3180
+46-60    1937
+61-90     752
+
+Regional Distribution:
+Region
+Central    2048
+East       2032
+South      1998
+West       1974
+North      1948
